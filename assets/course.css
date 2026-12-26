@@ -1,0 +1,6 @@
+/* Οι εικόνες των οδηγιών ξεχωρίζουν από το φόντο της σελίδας. */
+.md-typeset img { border-radius: .2rem; }
+.md-typeset figure img { box-shadow: 0 1px 6px rgba(0,0,0,.35); }
+/* Τα ονόματα αρχείων στην πρώτη στήλη των πινάκων δεν σπάνε σε δύο γραμμές. */
+.md-typeset table:not([class]) td:first-child code,
+.md-typeset table:not([class]) td:first-child a { white-space: nowrap; }

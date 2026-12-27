@@ -4,3 +4,7 @@
 /* Τα ονόματα αρχείων στην πρώτη στήλη των πινάκων δεν σπάνε σε δύο γραμμές. */
 .md-typeset table:not([class]) td:first-child code,
 .md-typeset table:not([class]) td:first-child a { white-space: nowrap; }
+/* Το θέμα βάζει μπροστά από τα πλήκτρα σύμβολα τύπου Mac (⌃ ⎇ ⇧). Τα πληκτρολόγια
+   του εργαστηρίου είναι Windows, οπότε μένει μόνο το όνομα: Ctrl, Alt, Shift. */
+.md-typeset .keys kbd[class]::before,
+.md-typeset .keys kbd[class]::after { content: none; }
